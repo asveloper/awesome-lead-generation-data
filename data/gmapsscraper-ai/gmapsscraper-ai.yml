@@ -1,0 +1,13 @@
+name: "GMapsScraper AI"
+description: "GMapsScraper AI extracts Google Maps business leads including names, phones, emails, websites, and ratings via Chrome extension, REST API, and MCP. Freemium with a free credit tier."
+source_url: "https://gmapsscraper.io/"
+category: "Lead Capture"
+tags:
+  - "lead-capture"
+  - "api"
+  - "freemium"
+  - "chrome-extension"
+  - "mcp"
+icon_url: "https://icons.duckduckgo.com/ip3/gmapsscraper.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://gmapsscraper.io/>\n- GitHub: <https://github.com/gmapsscraper/gmapsscraper>\n"
+updated_at: "2026-12-05 21:50"
