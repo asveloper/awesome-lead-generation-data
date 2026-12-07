@@ -1,0 +1,11 @@
+name: "Company Social Profile Finder"
+description: "Company Social Profile Finder is an Apify Actor by Public Records that takes a company name, website or Google Maps listing and returns its LinkedIn, X, YouTube, Instagram and Facebook links, with the evidence for each. Links are read from the company's own site and are not verified against the networks. It runs through the Apify API with pay-per-use pricing."
+source_url: "https://apify.com/publicrecords/company-social-profile-finder"
+category: "Data Enrichment APIs"
+tags:
+  - "data-enrichment-apis"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/apify.com.ico"
+markdown: "## Pricing\n\nPaid: pay per use on Apify, from $16 per 1,000 companies resolved.\n\n## Links\n\n- Website: <https://apify.com/publicrecords/company-social-profile-finder>\n"
+updated_at: "2026-12-07 17:00"
