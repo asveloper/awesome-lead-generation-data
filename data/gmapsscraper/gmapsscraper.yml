@@ -1,0 +1,12 @@
+name: "GMapsScraper"
+description: "GMapsScraper extracts Google Maps business leads (names, phones, emails, websites and ratings) to CSV, Excel or JSON through a browser extension and a developer API. It is freemium, with free credits, monthly plans and one-time search packs."
+source_url: "https://gmapsscraper.io/"
+category: "Lead Capture"
+tags:
+  - "lead-capture"
+  - "api"
+  - "freemium"
+  - "chrome-extension"
+icon_url: "https://icons.duckduckgo.com/ip3/gmapsscraper.io.ico"
+markdown: "## Pricing\n\nFreemium: free credits, then monthly plans or one-time search packs.\n\n## Links\n\n- Website: <https://gmapsscraper.io/>\n- Extension source: <https://github.com/gmapsscraper/google-maps-scraper>\n\nLicense: MIT (browser extension).\n"
+updated_at: "2026-12-05 21:50"
