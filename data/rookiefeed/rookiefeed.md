@@ -15,4 +15,4 @@ Paid. Starts at $59/month.
 
 ## Links
 
-- Website: <https://rookiefeed.com/?ref=everworks>
+- Website: <https://rookiefeed.com/>
